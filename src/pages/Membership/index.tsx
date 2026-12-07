@@ -61,9 +61,9 @@ const tiers = [
         tagColor: "green",
         body: "The basic entry point for CISON membership, open to all those with interest in statistics and the Institute's objectives.",
         items: [
-            { icon: Student, text: "Student Member — for undergraduates & postgraduates" },
-            { icon: UserCircleCheck, text: "Registered Statistician — open entry for professionals" },
-            { icon: ChartLineUp, text: "After 2 years → Associate Statistician (A.Stat.)" },
+            { icon: Student, text: "Student Member for undergraduates" },
+            { icon: UserCircleCheck, text: "Registered Statistician is open for all professionals and Postgraduates" },
+            // { icon: ChartLineUp, text: "After 2 years → Associate Statistician (A.Stat.)" },
         ],
         cta: "Become a Registered Member",
         href: "https://my.cison.org.ng/member-registration/",
