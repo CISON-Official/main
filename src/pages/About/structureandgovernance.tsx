@@ -2,7 +2,7 @@ import { Reveal } from "@/animate";
 import { Breadcrumb, PageHero, type BreadcrumbType } from "@/components/Hero";
 import RoutePath from "@/routes";
 import { Separator } from "@base-ui/react";
-import { BookOpenIcon, BuildingIcon, DiamondsFourIcon, HouseIcon, IdentificationBadgeIcon, Shield, StackIcon } from "@phosphor-icons/react";
+import { BookOpenIcon, BuildingIcon, DiamondsFourIcon, DownloadSimpleIcon, HouseIcon, IdentificationBadgeIcon, Shield, StackIcon } from "@phosphor-icons/react";
 import { motion } from "framer-motion";
 
 const councilMembers = [
@@ -76,6 +76,16 @@ function GovernanceContent() {
                             Governing Council at the apex of the organisation.
                         </p>
                     </div>
+
+                    <a
+                        href={RoutePath.GovernanceFrameworkStateChapters}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex w-fit items-center gap-2 rounded-lg bg-[#6dd249] px-5 py-3 text-xs font-bold uppercase tracking-widest text-[#080e18] transition-colors hover:bg-[#5bb83d]"
+                    >
+                        <DownloadSimpleIcon className="w-4 h-4" />
+                        Governance Framework for State Chapters
+                    </a>
                 </Reveal>
 
                 {/* Divider */}

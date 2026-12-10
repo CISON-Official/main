@@ -49,6 +49,9 @@ const RoutePath = {
    CISON2026ConferenceBookOfAbstracts: "/pdf/Book of Abstract 2026 Conference FINAL FINAL_NOT REG removed.pdf",
     CISON2025ConferenceProceeding: "/pdf/2025-CONFERENCE-PROCEEDINGS_FINAL-DRAFT.pdf",
     CISON2024ConferenceProceeding: "/pdf/2024-PROCEEDINGS-SUBMITTED-FOR-PUBLICATION_UPDATED.pdf",
+    CISONSyllabus2026: "/pdf/CISON Syllabus 2026.pdf",
+    GovernanceFrameworkStateChapters: "/pdf/Governance Framework  for State Chapters of CISON - Circulate.pdf",
+    NewsletterQ22026: "/pdf/Q2 2026 Newsletter.pdf",
 
 
     // Privacy

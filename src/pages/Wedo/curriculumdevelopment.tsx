@@ -16,6 +16,7 @@ import {
 import { useTheme } from "@/context/ThemeContext";
 import { Reveal } from "@/animate";
 import CTAStrip from "@/components/cta";
+import RoutePath from "@/routes";
 
 // ── Certificate Levels ────────────────────────────────────────────────────────
 const levels = [
@@ -185,6 +186,18 @@ function Hero({ theme }: { theme: string }) {
                                     weight="bold"
                                     className="group-hover:translate-x-1 transition-transform"
                                 />
+                            </a>
+                            <a
+                                href={RoutePath.CISONSyllabus2026}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className={`inline-flex items-center gap-2 border font-bold px-6 py-3 text-sm transition-colors duration-300 ${dark
+                                    ? "border-white/20 text-white/70 hover:border-[#22c55e] hover:text-[#22c55e]"
+                                    : "border-green-300 text-green-800 hover:border-[#22c55e] hover:text-[#22c55e]"
+                                    }`}
+                            >
+                                CISON Syllabus 2026
+                                <ArrowSquareOut size={13} weight="bold" />
                             </a>
                             <a
                                 href="https://my.cison.org.ng"
