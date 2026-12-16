@@ -7,24 +7,24 @@ export interface NewsInterface {
     expiry: Date;
 }
 const NewsAnnouncementData:NewsInterface[] = [
-    {
-        title:"African Statistics Day 2026",
-        route: RoutePath.AfricanStatisticsDay2026,
-        description: "CISON celebrates African Statistics Day 2026: Institutionalising Water and Sanitation Statistics for Sustainable and Climate-Resilient Development in Africa.",
-        expiry: new Date("2026/12/31"),
-    },
+    // {
+    //     title:"African Statistics Day 2026",
+    //     route: RoutePath.AfricanStatisticsDay2026,
+    //     description: "CISON celebrates African Statistics Day 2026: Institutionalising Water and Sanitation Statistics for Sustainable and Climate-Resilient Development in Africa.",
+    //     expiry: new Date("2026/12/31"),
+    // },
     // {
     //     title:"3rd CISON International Annual Conference (2026)",
     //     route: RoutePath.Conference2026,
     //     description:"Intensive technical sessions, member induction and certification.",
     //     expiry: new Date("2026/10/12"),
     // },
-    {
-        title:"Q4 PRS Registration",
-        route: RoutePath.ThirdFourthQuarterPRS2026,
-        description: "Empowering Institutional Leaders and Technical professionals with data-driven methodologies and executive tools to shape the future of governance.",
-        expiry: new Date("2026/11/23"),
-    },
+    // {
+    //     title:"Q4 PRS Registration",
+    //     route: RoutePath.ThirdFourthQuarterPRS2026,
+    //     description: "Empowering Institutional Leaders and Technical professionals with data-driven methodologies and executive tools to shape the future of governance.",
+    //     expiry: new Date("2026/11/23"),
+    // },
     {
         title:"JCISON Call for Papers",
         description: "The Journal of CISON invites researchers, academicians, and practitioners to submit original research papers, review articles, and case studies for our upcoming edition.",
