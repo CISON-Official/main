@@ -136,6 +136,12 @@ const SEO_DATA: Record<string, SEOProps> = {
         canonicalUrl: RoutePath.AfricanStatisticsDay2026,
         keywords: "African Statistics Day 2026, CISON, water and sanitation statistics, sustainable development, climate-resilient development, Africa, statistics Nigeria",
     },
+    [RoutePath.SecondGoverningCouncilInauguration]: {
+        title: "CISON Inaugurates Second Governing Council | CISON",
+        description: "Read how CISON inaugurated its Second Governing Council in Abuja under Dr. Umaru Baba, marking a new era of leadership, professional excellence, and institutional development.",
+        canonicalUrl: RoutePath.SecondGoverningCouncilInauguration,
+        keywords: "CISON, Second Governing Council, Dr Umaru Baba, Dr Godday Ebuh, CISON inauguration, Abuja, professional excellence, institutional development, statistics Nigeria",
+    },
     [`${RoutePath.CPDPolicy}`]: {
         title: "Continous Professional Development ",
         description: "About CISON as a statistical association",

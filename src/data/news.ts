@@ -7,6 +7,12 @@ export interface NewsInterface {
     expiry: Date;
 }
 const NewsAnnouncementData:NewsInterface[] = [
+    {
+        title:"New Governing Council Inaugurated",
+        route: RoutePath.SecondGoverningCouncilInauguration,
+        description: "CISON inaugurates its Second Governing Council in Abuja, ushering in a new era of leadership, professional excellence, and institutional development.",
+        expiry: new Date("2027/12/31"),
+    },
     // {
     //     title:"African Statistics Day 2026",
     //     route: RoutePath.AfricanStatisticsDay2026,

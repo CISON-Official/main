@@ -95,6 +95,7 @@ const RoutePath = {
     News: "/news",
     InductionList2026: "/news/2026-induction-list",
     AfricanStatisticsDay2026: "/news/african-statistics-day-2026",
+    SecondGoverningCouncilInauguration: "/news/second-governing-council-inauguration",
 
 
 

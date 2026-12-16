@@ -110,6 +110,7 @@ const DonatePage = lazy(() => import("@/pages/MISC/donate"))
 // News
 const InductionList2026Page = lazy(() => import("@/pages/News/2026-induction-list"));
 const AfricanStatisticsDay2026Page = lazy(() => import("@/pages/News/african-statistics-day-2026"));
+const SecondGoverningCouncilInaugurationPage = lazy(() => import("@/pages/News/second-governing-council-inauguration"));
 
 
 function App() {
@@ -201,6 +202,7 @@ function App() {
             <Route path={RoutePath.News}>
               <Route path={RoutePath.InductionList2026} element={<InductionList2026Page />} />
               <Route path={RoutePath.AfricanStatisticsDay2026} element={<AfricanStatisticsDay2026Page />} />
+              <Route path={RoutePath.SecondGoverningCouncilInauguration} element={<SecondGoverningCouncilInaugurationPage />} />
             </Route>
 
             <Route path={RoutePath.AnnualFees} element={<AnnualFeesPage />} />
