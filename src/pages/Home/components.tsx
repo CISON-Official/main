@@ -224,7 +224,7 @@ function HeroSlider() {
         currentDate.setHours(0, 0, 0, 0);
 
         return expiryDate >= currentDate;
-    }).slice(0, 6);
+    });
 
 
     const go = (idx: number) => {

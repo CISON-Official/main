@@ -96,6 +96,7 @@ const RoutePath = {
     InductionList2026: "/news/2026-induction-list",
     AfricanStatisticsDay2026: "/news/african-statistics-day-2026",
     SecondGoverningCouncilInauguration: "/news/second-governing-council-inauguration",
+    JCISONCPDI2026Conference: "/news/jcison-cpdi-2026-conference-best-papers",
 
 
 

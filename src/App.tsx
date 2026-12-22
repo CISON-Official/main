@@ -108,9 +108,11 @@ const WPADMINPage = lazy(() => import("@/pages/MISC/wp-admin"))
 const DonatePage = lazy(() => import("@/pages/MISC/donate"))
 
 // News
-const InductionList2026Page = lazy(() => import("@/pages/News/2026-induction-list"));
-const AfricanStatisticsDay2026Page = lazy(() => import("@/pages/News/african-statistics-day-2026"));
-const SecondGoverningCouncilInaugurationPage = lazy(() => import("@/pages/News/second-governing-council-inauguration"));
+const NewsIndexPage = lazy(() => import("@/pages/News"));
+const InductionList2026Page = lazy(() => import("@/pages/News/contents/2026/september/2026-induction-list"));
+const AfricanStatisticsDay2026Page = lazy(() => import("@/pages/News/contents/2026/november/african-statistics-day-2026"));
+const SecondGoverningCouncilInaugurationPage = lazy(() => import("@/pages/News/contents/2026/december/second-governing-council-inauguration"));
+const JCISONCPDI2026ConferencePage = lazy(() => import("@/pages/News/contents/2026/october/jcison-cpdi-2026-conference"));
 
 
 function App() {
@@ -200,9 +202,11 @@ function App() {
             </Route>
 
             <Route path={RoutePath.News}>
+              <Route index element={<NewsIndexPage />} />
               <Route path={RoutePath.InductionList2026} element={<InductionList2026Page />} />
               <Route path={RoutePath.AfricanStatisticsDay2026} element={<AfricanStatisticsDay2026Page />} />
               <Route path={RoutePath.SecondGoverningCouncilInauguration} element={<SecondGoverningCouncilInaugurationPage />} />
+              <Route path={RoutePath.JCISONCPDI2026Conference} element={<JCISONCPDI2026ConferencePage />} />
             </Route>
 
             <Route path={RoutePath.AnnualFees} element={<AnnualFeesPage />} />

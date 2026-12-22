@@ -2,7 +2,17 @@ import NewsAnnouncementData from "@/data/news";
 import { motion } from "framer-motion";
 
 export function NewsAnnouncement() {
-    const duplicatedData = [...NewsAnnouncementData, ...NewsAnnouncementData, ...NewsAnnouncementData];
+    const duplicatedData = [...NewsAnnouncementData, ...NewsAnnouncementData, ...NewsAnnouncementData].filter((e) => {
+        if (!e.expiry) return true;
+
+        const expiryDate = new Date(e.expiry);
+        const currentDate = new Date();
+
+        expiryDate.setHours(0, 0, 0, 0);
+        currentDate.setHours(0, 0, 0, 0);
+
+        return expiryDate > currentDate;
+    });
 
     return (
         <div className="w-full overflow-hidden mb-6 bg-slate-200 dark:bg-slate-800">

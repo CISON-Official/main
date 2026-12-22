@@ -19,7 +19,7 @@ const routePriority: Record<string, number> = {
   '/membership': 0.8,
   '/contact': 0.7,
   '/events': 0.85,
-  '/news': 0.7,
+  '/news': 1,
 };
 
 const getRoutePriority = (route: string): number => {
@@ -264,7 +264,7 @@ Crawl-delay: 0
 
 User-agent: Bingbot
 Allow: /
-Crawl-delay: 1
+Crawl-delay: 0
 
 # Sitemap Declaration
 Sitemap: ${baseUrl}/sitemap.xml

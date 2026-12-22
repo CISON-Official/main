@@ -142,6 +142,12 @@ const SEO_DATA: Record<string, SEOProps> = {
         canonicalUrl: RoutePath.SecondGoverningCouncilInauguration,
         keywords: "CISON, Second Governing Council, Dr Umaru Baba, Dr Godday Ebuh, CISON inauguration, Abuja, professional excellence, institutional development, statistics Nigeria",
     },
+    [RoutePath.JCISONCPDI2026Conference]: {
+        title: "JCISON CPDI Best Papers at 2026 CISON Conference | CISON",
+        description: "JCISON launched the Conference-Linked Paper Development Initiative (CPDI) at the 2026 CISON International Conference in Abuja, recognising four best papers across three award positions.",
+        canonicalUrl: RoutePath.JCISONCPDI2026Conference,
+        keywords: "JCISON, CPDI, Conference-Linked Paper Development Initiative, CISON 2026 conference, best papers, statistical research Nigeria, CHIDA Hotel Abuja",
+    },
     [`${RoutePath.CPDPolicy}`]: {
         title: "Continous Professional Development ",
         description: "About CISON as a statistical association",

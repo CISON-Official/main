@@ -71,7 +71,7 @@ const routes = [
         name: 'News & Events',
         href: '/event',
         children: [
-            { name: 'News', href: '/portal/news' },
+            { name: 'News', href: RoutePath.News },
             { name: 'Upcoming Events', href: RoutePath.Event },
             // { name: 'Vacancy Announcement', href: 'https://cison.org.ng/vacancy-announcement/' },
         ],
