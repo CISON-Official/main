@@ -8,7 +8,7 @@ import RoutePath from "@/routes";
 import EditorInChief from "@/data/council/editor-in-chief";
 import ManagingEditor from "@/data/council/managing-editor";
 import AssociateEditor from "@/data/council/associate-editor";
-import ElectedMemberSix from "@/data/council/elected-member-six";
+// import ElectedMemberSix from "@/data/council/elected-member-six";
 import ElectedMemberFive from "@/data/council/elected-member-five";
 import ElectedMemberFour from "@/data/council/elected-member-four";
 import CBNRepresentative from "@/data/council/cbn-rep";
@@ -156,18 +156,21 @@ const councilMembers: Person[] = [
         role: President.role,
         href: RoutePath.President,
         img: President.img,
+        credentials: President.credentials
     },
     {
         name: VicePresident.name,
         role: VicePresident.role,
         href: RoutePath.VicePresident,
         img: VicePresident.img,
+        credentials: Registrar.credentials
     },
     {
         name: Registrar.name,
         role: Registrar.role,
         href: RoutePath.Registrar,
         img: Registrar.img,
+        credentials: Registrar.credentials
     },
 ];
 
@@ -177,37 +180,43 @@ const electedMembers: Person[] = [
         role: ElectedMemberOne.role,
         href: RoutePath.ElectedMemberOne,
         img: ElectedMemberOne.img,
+        credentials: ElectedMemberOne.credentials
     },
     {
         name: ElectedMemberTwo.name,
         role: ElectedMemberTwo.role,
         href: RoutePath.ElectedMemberTwo,
         img: ElectedMemberTwo.img,
+        credentials: ElectedMemberTwo.credentials
     },
     {
         name: ElectedMemberThree.name,
         role: ElectedMemberThree.role,
         href: RoutePath.ElectedMemberThree,
         img: ElectedMemberThree.img,
+        credentials: ElectedMemberThree.credentials
     },
     {
         name: ElectedMemberFour.name,
         role: ElectedMemberFour.role,
         href: RoutePath.ElectedMemberFour,
         img: ElectedMemberFour.img,
+        credentials: ElectedMemberFour.credentials
     },
     {
         name: ElectedMemberFive.name,
         role: ElectedMemberFive.role,
         href: RoutePath.ElectedMemberFive,
         img: ElectedMemberFive.img,
+        credentials: ElectedMemberFive.credentials
     },
-    {
-        name: ElectedMemberSix.name,
-        role: ElectedMemberSix.role,
-        href: RoutePath.ElectedMemberSix,
-        img: ElectedMemberSix.img,
-    },
+    // {
+    //     name: ElectedMemberSix.name,
+    //     role: ElectedMemberSix.role,
+    //     href: RoutePath.ElectedMemberSix,
+    //     img: ElectedMemberSix.img,
+    //     credentials: ElectedMemberSix.credentials,
+    // },
 ];
 
 const institutionalReps: Person[] = [
@@ -216,18 +225,21 @@ const institutionalReps: Person[] = [
         role: CBNRepresentative.role,
         href: RoutePath.CBNRepresentative,
         img: CBNRepresentative.img,
+        credentials: CBNRepresentative.credentials,
     },
     {
         name: NPCRepresentative.name,
         role: NPCRepresentative.role,
         href: RoutePath.NPCRepresentative,
         img: NPCRepresentative.img,
+        credentials: NPCRepresentative.credentials
     },
     {
         name: NBSRepresentative.name,
         role: NBSRepresentative.role,
         href: RoutePath.NBSRepresentative,
         img: NBSRepresentative.img,
+        credentials: NBSRepresentative.credentials
     },
 ];
 
@@ -237,12 +249,14 @@ const editorialBoard: Person[] = [
         role: EditorInChief.role,
         href: RoutePath.EditorInChief,
         img: EditorInChief.img,
+        credentials: EditorInChief.credentials,
     },
     {
         name: ManagingEditor.name,
         role: ManagingEditor.role,
         href: RoutePath.ManagingEditor,
         img: ManagingEditor.img,
+        credentials: ManagingEditor.credentials,
     },
     {
         name: AssociateEditor.name,
@@ -332,7 +346,6 @@ function MainContent() {
     );
 }
 
-// ─── Page Root ────────────────────────────────────────────────────────────────
 
 export default function OurPeoplePage() {
     const crumbles: BreadcrumbType[] = [

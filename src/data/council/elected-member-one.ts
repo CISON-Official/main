@@ -6,6 +6,7 @@ const ElectedMemberOne: PersonInterface = {
     name: "Prof. Julian Ibezimako Mbegbu",
     role: "Council Member, Elected",
     category: "Governing Council",
+    credentials: "FCISON",
     img: Image,
     backHref: RoutePath.OurPeople,
     bio: "Prof. Julian Ibezimako Mbegbu is a distinguished Professor of Statistics at the University of Benin and serves as an Editorial Board Member of the Journal of the Chartered Institute of Statisticians of Nigeria. He is the pioneer Head of the Department of Statistics at the University of Benin and has contributed significantly to statistical research and education in Nigeria.",

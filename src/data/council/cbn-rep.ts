@@ -5,6 +5,7 @@ import Image from "@/assets/council/Dr.-Michael-Mba.webp"
 const CBNRepresentative: PersonInterface = {
     name: "Dr. Michael Mba",
     role: "Council Member: Represents CBN",
+    credentials: "FCISON",
     category: "CBN Representatives",
     img: Image,
     backHref: RoutePath.OurPeople,

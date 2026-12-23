@@ -7,6 +7,7 @@ const NPCRepresentative: PersonInterface = {
     role: "Council Member: Represents NPC",
     category: "NPC Representative",
     img: Image,
+    credentials: "FCISON",
     backHref: RoutePath.OurPeople,
 
     bio: `

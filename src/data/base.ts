@@ -1,5 +1,9 @@
 import type { AuthorsInterface } from "@/authors";
 
+export interface Tenure {
+    start: Date,
+    end?: Date,
+}
 export interface Publication {
     title: string;
     journal: string;
@@ -36,6 +40,7 @@ export interface PersonInterface {
     social: Social;
     fellowship?: string;
     membersince?: Number;
+    tenure?: Tenure
 };
 
 export interface EventLocation {
@@ -84,5 +89,5 @@ export interface SEOProps {
     author?: string;
     keywords?: string;
     noIndex?: boolean;
-    person?:AuthorsInterface
+    person?: AuthorsInterface
 }

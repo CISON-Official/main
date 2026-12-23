@@ -4,6 +4,7 @@ import Image from "@/assets/council/ATOI-NGOZI-VICTOR.webp"
 
 const ManagingEditor: PersonInterface = {
   name: "Dr. Atoi Ngozi Victor",
+  credentials: "FCISON",
   role: "Managing Editor: Journal of CISON",
   category: "Editorial Board",
   img: Image,
