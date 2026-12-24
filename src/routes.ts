@@ -46,7 +46,7 @@ const RoutePath = {
     // Documents
     CISONAct: "/pdf/CISON-Act-2022-compressed.pdf",
     CISONBookOfAbstracts: "/pdf/CISON Book of Abstracts FINAL-1.pdf",
-   CISON2026ConferenceBookOfAbstracts: "/pdf/Book of Abstract 2026 Conference FINAL FINAL_NOT REG removed.pdf",
+    CISON2026ConferenceBookOfAbstracts: "/pdf/Book of Abstract 2026 Conference FINAL FINAL_NOT REG removed.pdf",
     CISON2025ConferenceProceeding: "/pdf/2025-CONFERENCE-PROCEEDINGS_FINAL-DRAFT.pdf",
     CISON2024ConferenceProceeding: "/pdf/2024-PROCEEDINGS-SUBMITTED-FOR-PUBLICATION_UPDATED.pdf",
     CISONSyllabus2026: "/pdf/CISON Syllabus 2026.pdf",
@@ -104,7 +104,15 @@ const RoutePath = {
     OurPeople: "/our-people",
 
     // Former 
-    CrownPrinceAbubakarBelloAfegbua: "/about/crown-prince-abubakar-bello-afegbua",
+    FormerLeadership: "/former",
+    DrGoddayEbuh: "/former/dr-godday-ebuh",
+    ProfGulumbe: "/former/prof-s-u-gulumbe",
+    AiyedunStephenMosimabale: "/former/aiyedun-stephen-mosimabale",
+    BelloJaafar: "/former/bello-jaafar",
+    DrBrightAjibade: "/former/dr-bright-ajibade",
+    DrUchennaOgoke: "/former/dr-uchenna-ogoke",
+    DrMichaelMba: "/former/dr-michael-mba",
+    CrownPrinceAbubakarBelloAfegbua: "/former/crown-prince-abubakar-bello-afegbua",
 
     // Misc
     HowToPay: "/misc/how-to-pay",
@@ -128,7 +136,7 @@ export const legacyRedirectRules = [
     { from: "history", to: RoutePath.OurHistory },
     { from: "membership", to: RoutePath.Membership },
     { from: "Professional", to: RoutePath.ProfessionalExamination },
-    { from: "privacy", to: RoutePath.PrivacyPolicy}
+    { from: "privacy", to: RoutePath.PrivacyPolicy }
 ];
 
 export default RoutePath;

@@ -21,6 +21,7 @@ const footerWhoWeAre = [
   { name: 'Departments', href: RoutePath.Departments },
   { name: 'Our Committees', href: RoutePath.Committee },
   { name: 'Contact CISON', href: RoutePath.ContactUs },
+  {name: 'Previous Leadership', href: RoutePath.FormerLeadership}
 ];
 
 function Footer() {

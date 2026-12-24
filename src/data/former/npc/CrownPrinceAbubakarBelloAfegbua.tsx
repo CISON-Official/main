@@ -4,7 +4,7 @@ import Image from "@/assets/council/Crown-Prince-Abubakar-Bello-Afegbua.webp"
 
 const CrownPrinceAbubakarBelloAfegbua: PersonInterface = {
     name: "Crown Prince Abubakar Bello Afegbua",
-    role: "Former Council Member Representing NPC",
+    role: "Former NPC Rep",
     category: "Former NPC Representatives",
     img: Image,
     backHref: RoutePath.OurPeople,
@@ -23,6 +23,7 @@ const CrownPrinceAbubakarBelloAfegbua: PersonInterface = {
     ],
     social: {
         email: "crownprince@traditional.gov.ng"
-    }
+    },
+    tenure: { start: new Date("2024/10/1"), end: new Date("2026/12/10") }
 }
 export default CrownPrinceAbubakarBelloAfegbua;

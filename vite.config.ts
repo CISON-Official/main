@@ -20,6 +20,7 @@ const routePriority: Record<string, number> = {
   '/contact': 0.7,
   '/events': 0.85,
   '/news': 1,
+  '/former': 0.5,
 };
 
 const getRoutePriority = (route: string): number => {
